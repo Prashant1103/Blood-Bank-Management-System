@@ -35,6 +35,34 @@ A web-based Blood Bank Management System developed using PHP and MySQL. This pro
 6. Configure the database connection.
 7. Open `http://localhost/Blood-Bank-Management-System/` in your browser.
 
+## Screenshots
+### Home Page
+![Home Page](Screenshots/home.jpg)
+
+### Login Page
+![Login Page](Screenshots/login.jpg)
+
+### Registration Page
+![Register Page](Screenshots/register.jpg)
+
+### User Dashboard
+![User Dashboard](Screenshots/User%20Dashboard.jpg)
+
+### Admin Page
+![Admin Page](Screenshots/Admin%20Page.jpg)
+
+### Blood Availability
+![Blood Availability](Screenshots/Blood%20Availability.jpg)
+
+### Blood Request Page
+![Blood Request Page](Screenshots/Blood%20Request%20Page.jpg)
+
+### Blood Stock Management
+![Blood Stock Management](Screenshots/Blood%20Stock%20Management%20Page.jpg)
+
+### Donor Dashboard
+![Donor Dashboard](Screenshots/Donor%20Dashboard.jpg)
+
 ## Author
 Prashant Bhosale
 
